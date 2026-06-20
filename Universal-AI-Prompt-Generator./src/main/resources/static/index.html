@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal AI Prompt Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-animation"></div>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>🚀 Code-Vira AI Prompt Generator</h1>
+
+        <p class="subtitle">
+            Enter a short description and generate a professional AI prompt instantly.
+        </p>
+
+        <label>Short Description</label>
+
+        <textarea
+                id="description"
+                placeholder="Example: Create a workout plan for weight loss..."
+        ></textarea>
+
+        <div class="button-group">
+
+            <button class="generate-btn" onclick="generatePrompt()">
+                Generate Prompt
+            </button>
+
+            <button class="clear-btn" onclick="clearData()">
+                Clear
+            </button>
+
+        </div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <span>Generating Prompt...</span>
+        </div>
+
+        <div id="resultSection" class="result-section hidden">
+
+            <div class="result-header">
+                <h2>Generated Prompt</h2>
+
+                <button class="copy-btn" onclick="copyPrompt()">
+                    Copy
+                </button>
+            </div>
+
+            <div id="result"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
